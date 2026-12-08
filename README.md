@@ -74,7 +74,6 @@ Everything profiled for Castor is published on APIs.io rather than in this repos
 
 ### APIs (45)
 
-- [Castor Metadata API](https://apis.io/apis/castoredc/castoredc-metadata-api/) — Reference metadata such as countries.
 - [Castor Beta API](https://apis.io/apis/castoredc/castoredc-beta-api/) — The beta API from Castor — 6 operation(s) for beta.
 - [Castor Castor Internal API](https://apis.io/apis/castoredc/castoredc-castor-internal-api/) — The castor-internal API from Castor — 1 operation(s) for castor-internal.
 - [Castor Country API](https://apis.io/apis/castoredc/castoredc-country-api/) — The country API from Castor — 2 operation(s) for country.
@@ -119,6 +118,7 @@ Everything profiled for Castor is published on APIs.io rather than in this repos
 - [Castor User API](https://apis.io/apis/castoredc/castoredc-user-api/) — The user API from Castor — 2 operation(s) for user.
 - [Castor Verification API](https://apis.io/apis/castoredc/castoredc-verification-api/) — The verification API from Castor — 1 operation(s) for verification.
 - [Castor Visit API](https://apis.io/apis/castoredc/castoredc-visit-api/) — The visit API from Castor — 2 operation(s) for visit.
+- [Castor Metadata API](https://apis.io/apis/castoredc/castoredc-metadata-api/) — The metadata API from Castor — 2 operation(s) for metadata.
 
 ### Published properties
 
@@ -156,9 +156,9 @@ The data models the API reads and writes.
 - [InvitationSuccess](https://apis.io/schemas/castoredc/castoredc-invitation-success/)
 - [LinksCollection](https://apis.io/schemas/castoredc/castoredc-links-collection/)
 - [LinksSingle](https://apis.io/schemas/castoredc/castoredc-links-single/)
-- [Metadata](https://apis.io/schemas/castoredc/castoredc-metadata/)
 - [MetadataType](https://apis.io/schemas/castoredc/castoredc-metadata-type/)
 - [MonitoringValidationsCollection](https://apis.io/schemas/castoredc/castoredc-monitoring-validations-collection/)
+- [newInstitute](https://apis.io/schemas/castoredc/castoredc-new-institute/)
 - …and 66 more published on APIs.io
 
 #### JSON-LD (1)
