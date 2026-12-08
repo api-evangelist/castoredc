@@ -66,25 +66,59 @@
 
 Castor (Castor EDC / CDMS) is a cloud electronic data capture (EDC) and clinical data management platform for clinical trials and real-world research. Its RESTful API at https://data.castoredc.com/api exposes study configuration and collected data - studies, participants (records), institutes (sites), users, fields and field metadata, study data points, repeating data (reports), surveys and survey packages, audit trail, and batch data export - authenticated with OAuth2 client-credentials. The API is used to integrate Castor with external systems, automate data entry and extraction, and support statistical analysis via the official R and Python wrapper packages.
 
-**Areas:** Clinical Trials · Electronic Data Capture · EDC · Clinical Data Management · Healthcare · Life Sciences · Research
+**Areas:** Clinical Trials · Electronic Data Capture · EDC · Clinical Data Management · Healthcare · Life Sciences · Research · Health · Data Management · Artificial Intelligence
 
 ## Castor on APIs.io
 
 Everything profiled for Castor is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/castoredc/](https://apis.io/providers/castoredc/)** — or go straight to one of the APIs or properties below.
 
-### APIs (11)
+### APIs (45)
 
-- [Castor Audit Trail API](https://apis.io/apis/castoredc/castoredc-audit-trail-api/) — Immutable audit trail of study changes.
-- [Castor Data Export API](https://apis.io/apis/castoredc/castoredc-data-export-api/) — Bulk export of study data, structure, and option groups.
-- [Castor Fields API](https://apis.io/apis/castoredc/castoredc-fields-api/) — Study fields and their metadata (dependencies, option groups, validations).
-- [Castor Institutes API](https://apis.io/apis/castoredc/castoredc-institutes-api/) — Institutes (sites / centers) participating in a study.
 - [Castor Metadata API](https://apis.io/apis/castoredc/castoredc-metadata-api/) — Reference metadata such as countries.
-- [Castor Participants API](https://apis.io/apis/castoredc/castoredc-participants-api/) — Participants (records / subjects) enrolled in a study.
-- [Castor Reports API](https://apis.io/apis/castoredc/castoredc-reports-api/) — Reports / repeating data and their instances.
-- [Castor Studies API](https://apis.io/apis/castoredc/castoredc-studies-api/) — Studies accessible to the API client.
-- [Castor Study Data Points API](https://apis.io/apis/castoredc/castoredc-study-data-points-api/) — Collected values for study forms.
-- [Castor Surveys API](https://apis.io/apis/castoredc/castoredc-surveys-api/) — Surveys, survey packages, and ePRO.
-- [Castor Users API](https://apis.io/apis/castoredc/castoredc-users-api/) — Users and study membership.
+- [Castor Beta API](https://apis.io/apis/castoredc/castoredc-beta-api/) — The beta API from Castor — 6 operation(s) for beta.
+- [Castor Castor Internal API](https://apis.io/apis/castoredc/castoredc-castor-internal-api/) — The castor-internal API from Castor — 1 operation(s) for castor-internal.
+- [Castor Country API](https://apis.io/apis/castoredc/castoredc-country-api/) — The country API from Castor — 2 operation(s) for country.
+- [Castor Data Point Collection API](https://apis.io/apis/castoredc/castoredc-data-point-collection-api/) — The data-point-collection API from Castor — 13 operation(s) for data-point-collection.
+- [Castor Data Points API](https://apis.io/apis/castoredc/castoredc-data-points-api/) — The data-points API from Castor — 13 operation(s) for data-points.
+- [Castor Export API](https://apis.io/apis/castoredc/castoredc-export-api/) — The export API from Castor — 5 operation(s) for export.
+- [Castor Field API](https://apis.io/apis/castoredc/castoredc-field-api/) — The field API from Castor — 2 operation(s) for field.
+- [Castor Field Dependency API](https://apis.io/apis/castoredc/castoredc-field-dependency-api/) — The field-dependency API from Castor — 2 operation(s) for field-dependency.
+- [Castor Field Optiongroup API](https://apis.io/apis/castoredc/castoredc-field-optiongroup-api/) — The field-optiongroup API from Castor — 3 operation(s) for field-optiongroup.
+- [Castor Field Validation API](https://apis.io/apis/castoredc/castoredc-field-validation-api/) — The field-validation API from Castor — 2 operation(s) for field-validation.
+- [Castor Form API](https://apis.io/apis/castoredc/castoredc-form-api/) — The form API from Castor — 2 operation(s) for form.
+- [Castor Institute API](https://apis.io/apis/castoredc/castoredc-institute-api/) — The institute API from Castor — 2 operation(s) for institute.
+- [Castor Metadatatype API](https://apis.io/apis/castoredc/castoredc-metadatatype-api/) — The metadatatype API from Castor — 2 operation(s) for metadatatype.
+- [Castor Participant API](https://apis.io/apis/castoredc/castoredc-participant-api/) — The participant API from Castor — 2 operation(s) for participant.
+- [Castor Participant Device Token API](https://apis.io/apis/castoredc/castoredc-participant-device-token-api/) — The participant-device-token API from Castor — 1 operation(s) for participant-device-token.
+- [Castor Participant Econsent API](https://apis.io/apis/castoredc/castoredc-participant-econsent-api/) — The participant-econsent API from Castor — 1 operation(s) for participant-econsent.
+- [Castor Participant Progress API](https://apis.io/apis/castoredc/castoredc-participant-progress-api/) — The participant-progress API from Castor — 3 operation(s) for participant-progress.
+- [Castor Phase API](https://apis.io/apis/castoredc/castoredc-phase-api/) — The phase API from Castor — 2 operation(s) for phase.
+- [Castor Query API](https://apis.io/apis/castoredc/castoredc-query-api/) — The query API from Castor — 2 operation(s) for query.
+- [Castor Randomization API](https://apis.io/apis/castoredc/castoredc-randomization-api/) — The randomization API from Castor — 2 operation(s) for randomization.
+- [Castor Record API](https://apis.io/apis/castoredc/castoredc-record-api/) — The record API from Castor — 2 operation(s) for record.
+- [Castor Record Progress API](https://apis.io/apis/castoredc/castoredc-record-progress-api/) — The record-progress API from Castor — 1 operation(s) for record-progress.
+- [Castor Repeating Data API](https://apis.io/apis/castoredc/castoredc-repeating-data-api/) — The repeating-data API from Castor — 2 operation(s) for repeating-data.
+- [Castor Repeating Data Data Entry API](https://apis.io/apis/castoredc/castoredc-repeating-data-data-entry-api/) — The repeating-data-data-entry API from Castor — 2 operation(s) for repeating-data-data-entry.
+- [Castor Repeating Data Form API](https://apis.io/apis/castoredc/castoredc-repeating-data-form-api/) — The repeating-data-form API from Castor — 2 operation(s) for repeating-data-form.
+- [Castor Repeating Data Instance API](https://apis.io/apis/castoredc/castoredc-repeating-data-instance-api/) — The repeating-data-instance API from Castor — 5 operation(s) for repeating-data-instance.
+- [Castor Report API](https://apis.io/apis/castoredc/castoredc-report-api/) — The report API from Castor — 2 operation(s) for report.
+- [Castor Report Data Entry API](https://apis.io/apis/castoredc/castoredc-report-data-entry-api/) — The report-data-entry API from Castor — 2 operation(s) for report-data-entry.
+- [Castor Report Instance API](https://apis.io/apis/castoredc/castoredc-report-instance-api/) — The report-instance API from Castor — 5 operation(s) for report-instance.
+- [Castor Report Step API](https://apis.io/apis/castoredc/castoredc-report-step-api/) — The report-step API from Castor — 2 operation(s) for report-step.
+- [Castor Role API](https://apis.io/apis/castoredc/castoredc-role-api/) — The role API from Castor — 2 operation(s) for role.
+- [Castor Site API](https://apis.io/apis/castoredc/castoredc-site-api/) — The site API from Castor — 2 operation(s) for site.
+- [Castor Step API](https://apis.io/apis/castoredc/castoredc-step-api/) — The step API from Castor — 2 operation(s) for step.
+- [Castor Study API](https://apis.io/apis/castoredc/castoredc-study-api/) — The study API from Castor — 3 operation(s) for study.
+- [Castor Study Data Entry API](https://apis.io/apis/castoredc/castoredc-study-data-entry-api/) — The study-data-entry API from Castor — 4 operation(s) for study-data-entry.
+- [Castor Study Statistics API](https://apis.io/apis/castoredc/castoredc-study-statistics-api/) — The study-statistics API from Castor — 1 operation(s) for study-statistics.
+- [Castor Study User API](https://apis.io/apis/castoredc/castoredc-study-user-api/) — The study-user API from Castor — 2 operation(s) for study-user.
+- [Castor Survey API](https://apis.io/apis/castoredc/castoredc-survey-api/) — The survey API from Castor — 14 operation(s) for survey.
+- [Castor Survey Data Entry API](https://apis.io/apis/castoredc/castoredc-survey-data-entry-api/) — The survey-data-entry API from Castor — 4 operation(s) for survey-data-entry.
+- [Castor Survey Form API](https://apis.io/apis/castoredc/castoredc-survey-form-api/) — The survey-form API from Castor — 2 operation(s) for survey-form.
+- [Castor Survey Step API](https://apis.io/apis/castoredc/castoredc-survey-step-api/) — The survey-step API from Castor — 2 operation(s) for survey-step.
+- [Castor User API](https://apis.io/apis/castoredc/castoredc-user-api/) — The user API from Castor — 2 operation(s) for user.
+- [Castor Verification API](https://apis.io/apis/castoredc/castoredc-verification-api/) — The verification API from Castor — 1 operation(s) for verification.
+- [Castor Visit API](https://apis.io/apis/castoredc/castoredc-visit-api/) — The visit API from Castor — 2 operation(s) for visit.
 
 ### Published properties
 
@@ -94,7 +128,44 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Castoredc Agentic Access](https://apis.io/agentic-access/castoredc/castoredc-agentic-access/)
+- [Castor Agentic Access](https://apis.io/agentic-access/castoredc/castoredc-agentic-access/)
+
+#### JSON Schema (91)
+
+The data models the API reads and writes.
+
+- [AuditTrailEntry](https://apis.io/schemas/castoredc/castoredc-audit-trail-entry/)
+- [BatchExportRequest](https://apis.io/schemas/castoredc/castoredc-batch-export-request/)
+- [Country](https://apis.io/schemas/castoredc/castoredc-country/)
+- [CountryWithNoHalLinks](https://apis.io/schemas/castoredc/castoredc-country-with-no-hal-links/)
+- [Data](https://apis.io/schemas/castoredc/castoredc-data/)
+- [DeviceToken](https://apis.io/schemas/castoredc/castoredc-device-token/)
+- [Domain](https://apis.io/schemas/castoredc/castoredc-domain/)
+- [EConsentLink](https://apis.io/schemas/castoredc/castoredc-econsent-link/)
+- [Export](https://apis.io/schemas/castoredc/castoredc-export/)
+- [ExportSuccess](https://apis.io/schemas/castoredc/castoredc-export-success/)
+- [Field](https://apis.io/schemas/castoredc/castoredc-field/)
+- [FieldDependency](https://apis.io/schemas/castoredc/castoredc-field-dependency/)
+- [FieldOptionGroup](https://apis.io/schemas/castoredc/castoredc-field-option-group/)
+- [FieldResult](https://apis.io/schemas/castoredc/castoredc-field-result/)
+- [FieldValidation](https://apis.io/schemas/castoredc/castoredc-field-validation/)
+- [Form](https://apis.io/schemas/castoredc/castoredc-form/)
+- [Institute](https://apis.io/schemas/castoredc/castoredc-institute/)
+- [InstituteCollection](https://apis.io/schemas/castoredc/castoredc-institute-collection/)
+- [Invitation](https://apis.io/schemas/castoredc/castoredc-invitation/)
+- [InvitationSuccess](https://apis.io/schemas/castoredc/castoredc-invitation-success/)
+- [LinksCollection](https://apis.io/schemas/castoredc/castoredc-links-collection/)
+- [LinksSingle](https://apis.io/schemas/castoredc/castoredc-links-single/)
+- [Metadata](https://apis.io/schemas/castoredc/castoredc-metadata/)
+- [MetadataType](https://apis.io/schemas/castoredc/castoredc-metadata-type/)
+- [MonitoringValidationsCollection](https://apis.io/schemas/castoredc/castoredc-monitoring-validations-collection/)
+- …and 66 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Castoredc Context](https://apis.io/jsonld/castoredc/castoredc-context/)
 
 #### Collections (12)
 
@@ -113,60 +184,76 @@ Postman and Open Collection request collections.
 - [Castor EDC / CDMS Audit Trail Surveys API](https://apis.io/collections/castoredc/open-castoredc-surveys-api/)
 - [Castor EDC / CDMS Audit Trail Users API](https://apis.io/collections/castoredc/open-castoredc-users-api/)
 
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Castor Country Api Certification Overlay](https://apis.io/overlays/castoredc/castoredc-country-api-certification-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Castor API Rules](https://apis.io/rules/castoredc/castoredc-rules/)
+
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Castoredc Authentication](https://apis.io/security/castoredc/castoredc-authentication/)
-- [Castoredc Domain Security](https://apis.io/security/castoredc/castoredc-domain-security/)
-- [Castoredc Vulnerability Disclosure](https://apis.io/security/castoredc/castoredc-vulnerability-disclosure/)
+- [Castor Authentication](https://apis.io/security/castoredc/castoredc-authentication/)
+- [Castor Domain Security](https://apis.io/security/castoredc/castoredc-domain-security/)
+- [Castor Vulnerability Disclosure](https://apis.io/security/castoredc/castoredc-vulnerability-disclosure/)
 
 #### OAuth scopes (1)
 
 The permissions the API asks for.
 
-- [Castoredc Scopes](https://apis.io/scopes/castoredc/castoredc-scopes/)
+- [Castor Scopes](https://apis.io/scopes/castoredc/castoredc-scopes/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Castoredc Plans Pricing](https://apis.io/plans/castoredc/castoredc-plans-pricing/)
+- [Castor Plans Pricing](https://apis.io/plans/castoredc/castoredc-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Castoredc Rate Limits](https://apis.io/rate-limits/castoredc/castoredc-rate-limits/)
+- [Castor Rate Limits](https://apis.io/rate-limits/castoredc/castoredc-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Castoredc Finops](https://apis.io/finops/castoredc/castoredc-finops/)
+- [Castor Finops](https://apis.io/finops/castoredc/castoredc-finops/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.castoredc.com)
-- [Documentation](https://helpdesk.castoredc.com/application-programming-interface-api)
+- [Pricing](https://www.castoredc.com/pricing/)
 - [Blog](https://www.castoredc.com/blog/)
+- [Security](https://www.castoredc.com/responsible-disclosure-policy)
+- [Terms of service](https://www.castoredc.com/terms-of-use/)
+- [Privacy policy](https://www.castoredc.com/privacy-policy/)
+- [GitHub](https://github.com/castoredc)
 
 ## API Evangelist rating
 
-**Kin Score 29.1** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 32.8** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
-| Contract quality | 46.3 |
-| Contract governance | 0.0 |
-| Operational transparency | 7.9 |
+| Discoverability | 73.2 |
+| Contract quality | 55.9 |
+| Contract governance | 13.6 |
+| Operational transparency | 21.4 |
 | Developer ergonomics | 22.6 |
-| Access clarity | 7.9 |
+| Access clarity | 6.4 |
 
-**Agent readiness 23.3** — agent-aware
+**Agent readiness 26.9** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -176,7 +263,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | negotiable (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
+| Error Semantics | verified |
 | OpenAPI Examples | partial |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
@@ -189,8 +276,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 27.3** — Health
+**Regulatory alignment 25.7** — Health
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/castoredc/](https://apis.io/providers/castoredc/).
 
